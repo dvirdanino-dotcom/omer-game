@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2b2150" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="Spark Keepers" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="./icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>Omer and the Spark Keepers</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #2b2150; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+      #game { position: fixed; inset: 0; }
+      #rotate { display: none; position: fixed; inset: 0; z-index: 10; background: #2b2150; color: #fff; font-family: Heebo, Arial, sans-serif; font-size: 26px; line-height: 1.7; align-items: center; justify-content: center; flex-direction: column; text-align: center; }
+      #rotate svg { width: 120px; height: 120px; margin-bottom: 16px; }
+      @media (orientation: portrait) and (max-width: 900px) { #rotate { display: flex; } }
+    </style>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="rotate">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="32" width="76" height="40" rx="8" fill="none" stroke="#FFD66B" stroke-width="6"/><circle cx="78" cy="52" r="3" fill="#FFD66B"/></svg>
+      <div>Turn the phone sideways</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
